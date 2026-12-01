@@ -202,6 +202,12 @@ subparsers:
                           The timeout for the undercloud host to come back from a reboot after package updates or
                           an upgrade.
 
+                  skip-update:
+                      type: Bool
+                      default: false
+                      help: |
+                          Skip updating system packages on the undercloud.
+
             - title: Splitstack deployment
               options:
                   splitstack:
