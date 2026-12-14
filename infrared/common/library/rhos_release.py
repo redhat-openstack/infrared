@@ -313,7 +313,7 @@ def main():
     extra_ceph_version = module.params['extra_ceph_version']
 
     repo_args = ['-t', str(repo_directory)] if repo_directory and \
-        repo_directory != DEFAULT_TARGET_DIR else[]
+        repo_directory != DEFAULT_TARGET_DIR else []
 
     if discover_build and not puddle:
         puddle = do_build_discover()
@@ -365,8 +365,7 @@ def main():
             else:
                 cmd.extend([base_cmd, release])
 
-            if buildmods is not None\
-                    and not(len(buildmods) == 1 and 'none' in buildmods):
+            if not (len(buildmods) == 1 and 'none' in buildmods):
                 for buildmod in buildmods:
                     cmd.append(mods[buildmod.lower()])
 
